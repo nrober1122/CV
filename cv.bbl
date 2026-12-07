@@ -44,6 +44,36 @@
       \field{type}{phdthesis}
       \field{year}{2026}
     \endentry
+    \entry{rober2026nmrcbf}{article}{}
+      \name{author}{3}{}{%
+        {{hash=9770ca6135b21e25ccfdfc99d7e60eac}{%
+           family={\textbf{N.\bibnamedelimi Rober}},
+           familyi={N\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=780050ae70d6a240799a23302cbf6d49}{%
+           family={Jia},
+           familyi={J\bibinitperiod},
+           given={Yixuan},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=8848ce0ee15eec9f66f8d5f9006b8d66}{%
+           family={How},
+           familyi={H\bibinitperiod},
+           given={Jonathan\bibnamedelima P},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{92f57210ef18e124b79f07cda07f4949}
+      \strng{fullhash}{92f57210ef18e124b79f07cda07f4949}
+      \strng{bibnamehash}{92f57210ef18e124b79f07cda07f4949}
+      \strng{authorbibnamehash}{92f57210ef18e124b79f07cda07f4949}
+      \strng{authornamehash}{92f57210ef18e124b79f07cda07f4949}
+      \strng{authorfullhash}{92f57210ef18e124b79f07cda07f4949}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2608.20467}
+      \field{title}{Learning-Based Measurement-Robust Control Barrier Functions for Obstacle Avoidance under State Estimation Error}
+      \field{year}{2026}
+    \endentry
     \entry{rober2026guardian}{article}{}
       \name{author}{3}{}{%
         {{hash=9770ca6135b21e25ccfdfc99d7e60eac}{%
@@ -74,8 +104,11 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Control Systems Letters}
-      \field{title}{GUARDIAN: Safety Filtering for Systems with Perception Models Under Adversarial Attack}
+      \field{title}{{GUARDIAN}: Safety Filtering for Systems with Perception Models Under Adversarial Attack}
+      \field{volume}{10}
       \field{year}{2026}
+      \field{pages}{385\bibrangedash 390}
+      \range{pages}{6}
     \endentry
     \entry{mahesh2025safe}{article}{}
       \name{author}{9}{}{%
@@ -137,8 +170,12 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Transactions on Control Systems Technology (TCST)}
+      \field{number}{6}
       \field{title}{Safe Autonomy for Uncrewed Surface Vehicles Using Adaptive Control and Reachability Analysis}
+      \field{volume}{33}
       \field{year}{2025}
+      \field{pages}{2334\bibrangedash 2349}
+      \range{pages}{16}
     \endentry
     \entry{rober2024constraint}{article}{}
       \name{author}{2}{}{%
@@ -166,7 +203,10 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Control Systems Letters}
       \field{title}{Constraint-Aware Refinement for Safety Verification of Neural Feedback Loops}
+      \field{volume}{8}
       \field{year}{2024}
+      \field{pages}{3219\bibrangedash 3224}
+      \range{pages}{6}
     \endentry
     \entry{rober2024online}{inproceedings}{}
       \name{author}{8}{}{%
@@ -345,7 +385,10 @@
       \field{labeltitlesource}{title}
       \field{journaltitle}{IEEE Open Journal of Control Systems}
       \field{title}{Backward reachability analysis of neural feedback loops: Techniques for linear and nonlinear systems}
+      \field{volume}{2}
       \field{year}{2023}
+      \field{pages}{108\bibrangedash 124}
+      \range{pages}{17}
       \keyw{journal}
     \endentry
     \entry{rober2022backward}{inproceedings}{}
