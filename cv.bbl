@@ -110,6 +110,51 @@
       \field{pages}{385\bibrangedash 390}
       \range{pages}{6}
     \endentry
+    \entry{zhang2026physicalharm}{article}{}
+      \name{author}{6}{}{%
+        {{hash=01b269d774491d52d4c49ffd0052b2d6}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Hangtao},
+           giveni={H\bibinitperiod}}}%
+        {{hash=9770ca6135b21e25ccfdfc99d7e60eac}{%
+           family={\textbf{N.\bibnamedelimi Rober}},
+           familyi={N\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=9214e2979d282d7ec3510c526fae9dcc}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Sunggun},
+           giveni={S\bibinitperiod}}}%
+        {{hash=6142e23d9480ad25b3ba2dac726ee824}{%
+           family={Ravichandran},
+           familyi={R\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=2ae4b63ed737cd7c460502a3d6aa594a}{%
+           family={Hassani},
+           familyi={H\bibinitperiod},
+           given={Hamed},
+           giveni={H\bibinitperiod}}}%
+        {{hash=13515e3859af5918925e99eddb9a9079}{%
+           family={Pappas},
+           familyi={P\bibinitperiod},
+           given={George\bibnamedelima J},
+           giveni={G\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{dd2447aa84b01d80f3ec60094226482e}
+      \strng{fullhash}{dd2447aa84b01d80f3ec60094226482e}
+      \strng{bibnamehash}{dd2447aa84b01d80f3ec60094226482e}
+      \strng{authorbibnamehash}{dd2447aa84b01d80f3ec60094226482e}
+      \strng{authornamehash}{dd2447aa84b01d80f3ec60094226482e}
+      \strng{authorfullhash}{dd2447aa84b01d80f3ec60094226482e}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2612.10080}
+      \field{title}{{PhysicalHarm}: Safety Testing of Foundation Models for Robotics}
+      \field{year}{2026}
+    \endentry
     \entry{mahesh2025safe}{article}{}
       \name{author}{9}{}{%
         {{hash=32e6eb900acaae7141fde6f3e3083902}{%
