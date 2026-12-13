@@ -70,7 +70,8 @@
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{journaltitle}{arXiv preprint arXiv:2608.20467}
+      \field{journaltitle}{IEEE Robotics and Automation Letters (RA-L)}
+      \field{note}{Accepted}
       \field{title}{Learning-Based Measurement-Robust Control Barrier Functions for Obstacle Avoidance under State Estimation Error}
       \field{year}{2026}
     \endentry
